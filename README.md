@@ -10,7 +10,7 @@
           <p align="center">
 
 <div id="header" align="center">  <img src="https://komarev.com/ghpvc/?username=kyutbie&style=flat-square&color=(COLOR HERE)&label=TXT" alt=""/>
-<p align="left<img width="735" height="502<img width="735" height="502" alt="7c7bee81-9f6c-4dd7-9eb0-c86010a0ffdf" src="https://github.com/user-attachments/assets/e57aa83a-d973-407c-8185-02a119084a14" />
+<p align="center"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdVPY8K-uYfGVNmdYylhwcyy5cwCSKndTKpnmzdc18AA&s=10" width="500" height="100" /> </p>
 
 <details> 
   
